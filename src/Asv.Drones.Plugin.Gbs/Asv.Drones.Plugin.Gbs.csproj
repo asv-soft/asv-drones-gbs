@@ -3,7 +3,6 @@
     <PropertyGroup>
         <TargetFramework>$(TargetFrameworkValue)</TargetFramework>
         
-        <FileVersion>$(ProductVersion)</FileVersion>
         <Version>$(ProductVersion)</Version>
         <PackageVersion>$(ProductVersion)</PackageVersion>
         

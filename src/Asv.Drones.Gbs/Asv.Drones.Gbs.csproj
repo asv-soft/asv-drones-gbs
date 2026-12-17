@@ -5,7 +5,6 @@
         <TargetFramework>$(TargetFrameworkValue)</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <FileVersion>$(ProductVersion)</FileVersion>
         <ApplicationVersion>$(ProductVersion)</ApplicationVersion>
         <Version>$(ProductVersion)</Version>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
@@ -38,7 +37,7 @@
         <PackageReference Include="Asv.Sdr" Version="$(AsvSdrVersion)" />
         <PackageReference Include="Asv.Sdr.LimeSdr" Version="$(AsvSdrVersion)" />
         <PackageReference Include="Asv.Hal" Version="$(AsvHalVersion)" />
-        <PackageReference Include="DotNext.IO" Version="6.2.1" />
+        <PackageReference Include="DotNext.IO" Version="6.10.0" />
 
 
         <PackageReference Include="Microsoft.Extensions.Hosting" Version="$(DotNetVersion)" />

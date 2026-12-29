@@ -157,7 +157,7 @@ public class FixedModeDialogViewModel : GbsDialogViewModelBase
 
     private async ValueTask AddNewSavedCoordsAsync(CancellationToken cancel = default)
     {
-        if (!IsValid.Value)
+        if (!IsValid.CurrentValue)
         {
             return;
         }

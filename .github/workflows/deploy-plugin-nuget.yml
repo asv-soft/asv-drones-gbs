@@ -65,6 +65,7 @@ jobs:
           dotnet pack ${{ env.PLUGIN_PROJECT_PATH }} --configuration Release --no-build --output ${{ env.PACKAGE_OUTPUT_DIRECTORY }} /p:Version="${{ env.VERSION }}"
 
       - name: Push packages to GitHub Packages
+        if: false # Temporarily disabled until the GitHub Packages billing limit is resolved.
         run: dotnet nuget push "${{ env.PACKAGE_OUTPUT_DIRECTORY }}/*.nupkg" --api-key '${{ secrets.GIHUB_NUGET_AUTH_TOKEN }}' --skip-duplicate --source ${{ env.GITHUB_PACKAGES_URL }}
 
       - name: Authenticate to NuGet.org
